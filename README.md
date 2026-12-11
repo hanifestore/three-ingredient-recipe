@@ -13,4 +13,4 @@ Run with Node 22 or later:
 
     node main.ts
 
-The line is deterministic: every run writes the same 159 characters.
+The line is deterministic: every run writes the same 160 characters.
